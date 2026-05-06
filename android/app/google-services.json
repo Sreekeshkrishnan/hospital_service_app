@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "103350061177",
+    "project_id": "medicare-pro-e4d91",
+    "storage_bucket": "medicare-pro-e4d91.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:103350061177:android:69aa7172e1405d08c76ca8",
+        "android_client_info": {
+          "package_name": "com.example.hospital_service_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "103350061177-8n7vrn21o3rq3bcaq1kvjah4825ik050.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hospital_service_app",
+            "certificate_hash": "7f987b19073ea2eed6262e68036fecd9ed42a34c"
+          }
+        },
+        {
+          "client_id": "103350061177-4g79am8e1nmfhpmvdov881e316s5slje.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRb4duhzQSgaSjSuLJeGSy-yGDozHpnfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "103350061177-4g79am8e1nmfhpmvdov881e316s5slje.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "103350061177-heqjdmiq4e243epc9i42j1vp77od2ei8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hospitalServiceApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
